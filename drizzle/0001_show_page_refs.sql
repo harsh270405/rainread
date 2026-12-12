@@ -1,0 +1,1 @@
+ALTER TABLE `settings` ADD `show_page_refs` integer DEFAULT false NOT NULL;

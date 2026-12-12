@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local database, uploads and sample books
+/data
+
+# copied by scripts/copy-pdf-worker.mjs
+/public/pdf.worker.min.mjs
+
+!.env.example
+/.next-e2e
+/test-results
+/playwright-report
+/.next-build
