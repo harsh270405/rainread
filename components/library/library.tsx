@@ -74,7 +74,7 @@ export function Library() {
           </div>
         </nav>
 
-        <div className="absolute top-[22%] left-5 z-10 max-w-[25rem] text-white sm:left-8">
+        <div className="absolute bottom-[calc(clamp(56px,13.6vw,280px)*0.69+1.5rem)] left-5 z-10 max-w-[25rem] text-white sm:left-8">
           <p className="text-[15px] font-semibold text-[#f8cf94]">
             The kind of day books were made for.
           </p>
